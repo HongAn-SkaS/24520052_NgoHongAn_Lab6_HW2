@@ -11,4 +11,4 @@ Each entry documents a real AI failure with the mandatory 4-part post-mortem.
 4. **Verified manual fix:** (commit hash and the test that proves it)
 
 ## Entries
-_None yet._
+No
