@@ -1,0 +1,44 @@
+{
+  "name": "24520052_ngohongan_lab6_hw2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "start": "node dist/index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "agent": "tsx src/agent/run.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HongAn-SkaS/24520052_NgoHongAn_Lab6_HW2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/HongAn-SkaS/24520052_NgoHongAn_Lab6_HW2/issues"
+  },
+  "homepage": "https://github.com/HongAn-SkaS/24520052_NgoHongAn_Lab6_HW2#readme",
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.127",
+    "@ai-sdk/mcp": "^2.0.121",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "ai": "^7.1.18",
+    "diff": "^9.0.0",
+    "playwright": "^1.66.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}
