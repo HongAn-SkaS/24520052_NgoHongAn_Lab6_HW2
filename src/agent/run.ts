@@ -47,6 +47,9 @@ try {
     }
     messages.push({ role: 'tool', content: responses });
   }
+} catch (err) {
+  console.error('\nAgent failed:', err instanceof Error ? err.message : String(err));
+  process.exitCode = 1;
 } finally {
   rl.close();
   await close();
